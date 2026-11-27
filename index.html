@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>星野研究所 · AI 创意作品集</title>
+<meta name="description" content="四个人工智能创意小作品：月亮邮局、文字体温计、时间邮差、故事种子。">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="sky" aria-hidden="true"><div class="stars"></div><div class="shooting-stars"></div></div>
+
+<header class="topbar">
+  <a class="brand" href="#" data-nav="home"><span class="brand-moon">✦</span> 星野研究所</a>
+  <nav class="nav" id="mainNav">
+    <button class="nav-link active" data-nav="home">首页</button>
+    <button class="nav-link" data-nav="moon">月亮邮局</button>
+    <button class="nav-link" data-nav="thermo">文字体温计</button>
+    <button class="nav-link" data-nav="time">时间邮差</button>
+    <button class="nav-link" data-nav="story">故事种子</button>
+  </nav>
+</header>
+
+<main>
+<!-- ============ 首页 ============ -->
+<div class="app-view active" id="view-home">
+  <section class="section hero">
+    <div class="moon-wrap" aria-hidden="true"><div class="moon"></div><div class="moon-halo"></div></div>
+    <div class="hero-inner">
+      <p class="eyebrow">STARFIELD LAB · 人工智能创意作品集</p>
+      <h1>用 AI，<br>做几件<span class="glow">温柔的小事</span>。</h1>
+      <p class="hero-desc">四个关于情绪、文字、时间与想象力的创意实验。<br>每一个都简单好上手，却藏着一点小小的心意。</p>
+      <div class="hero-actions"><a href="#" class="btn btn-primary" data-nav="moon">开始探索 <span>→</span></a></div>
+    </div>
+  </section>
+  <section class="section works-section">
+    <div class="section-head">
+      <p class="eyebrow">WORKS · 四件作品</p>
+      <h2>挑一个，进去逛逛</h2>
+      <p class="section-sub">点击任意卡片，即可体验完整功能</p>
+    </div>
+    <div class="works-grid">
+      <div class="work-card" data-nav="moon" style="--c1:#ffd98a;--c2:#f6b95c">
+        <div class="work-icon">☾</div>
+        <div class="work-tag">情感陪伴 · 主推作品</div>
+        <h3>月亮邮局</h3>
+        <p>把心事写给月亮，AI 读懂你的情绪，回一封温柔的信。有些话，说给月亮听。</p>
+        <span class="work-enter">进入作品 →</span>
+      </div>
+      <div class="work-card" data-nav="thermo" style="--c1:#7ce0d0;--c2:#3aa8c8">
+        <div class="work-icon">🌡️</div>
+        <div class="work-tag">语言分析</div>
+        <h3>文字体温计</h3>
+        <p>给一段文字量个体温——测情绪、看温度、找关键词，让你的表达更有分寸。</p>
+        <span class="work-enter">进入作品 →</span>
+      </div>
+      <div class="work-card" data-nav="time" style="--c1:#a99bff;--c2:#7b6fe0">
+        <div class="work-icon">⏳</div>
+        <div class="work-tag">时间胶囊</div>
+        <h3>时间邮差</h3>
+        <p>写一封信寄给未来的自己，选个日子封存。到那天，再由时间替你拆开。</p>
+        <span class="work-enter">进入作品 →</span>
+      </div>
+      <div class="work-card" data-nav="story" style="--c1:#ff9ec4;--c2:#f06a9c">
+        <div class="work-icon">📖</div>
+        <div class="work-tag">创意生成</div>
+        <h3>故事种子</h3>
+        <p>给一个词，一颗种子，AI 帮你长出一个带插画的小故事。想象力，从此发芽。</p>
+        <span class="work-enter">进入作品 →</span>
+      </div>
+    </div>
+    <div class="works-note">☾ 这是一个课程创意作品 · 人工智能基础与应用 · 所有数据仅保存在你的浏览器</div>
+  </section>
+</div>
+
+<!-- ============ 作品1：月亮邮局 ============ -->
+<div class="app-view" id="view-moon">
+  <div class="work-banner" style="--c1:#ffd98a;--c2:#f6b95c">
+    <button class="back-btn" data-nav="home">← 返回作品集</button>
+    <div class="wb-icon">☾</div>
+    <h1>月亮邮局</h1>
+    <p>有些话，想说给月亮听。写下心事，收一封温柔的回信。</p>
+  </div>
+  <section class="section write-section">
+    <div class="section-head">
+      <p class="eyebrow">STEP 01 · 投递心事</p>
+      <h2>今晚，你想对月亮说什么？</h2>
+      <p class="section-sub">不用修饰，不用顾虑。说得越真实，回信越懂你。</p>
+    </div>
+    <div class="write-grid">
+      <div class="card compose-card">
+        <div class="card-label">选择此刻的心情</div>
+        <div class="mood-row" id="moodRow">
+          <button class="mood" data-mood="焦虑">🌧️ 焦虑</button>
+          <button class="mood" data-mood="难过">😢 难过</button>
+          <button class="mood" data-mood="孤独">🌙 孤独</button>
+          <button class="mood" data-mood="疲惫">😮‍💨 疲惫</button>
+          <button class="mood" data-mood="迷茫">🌫️ 迷茫</button>
+          <button class="mood" data-mood="开心">☀️ 开心</button>
+          <button class="mood" data-mood="平静">🍃 平静</button>
+        </div>
+        <div class="card-label label-gap">写下你的信</div>
+        <div class="textarea-wrap">
+          <textarea id="letterInput" maxlength="500" placeholder="例如：今天考试没考好，感觉自己好没用……&#10;&#10;月亮在这里，慢慢说。"></textarea>
+          <span class="char-count"><span id="charCount">0</span>/500</span>
+        </div>
+        <div class="compose-foot">
+          <span class="privacy-note">🔒 心事只保存在你的浏览器里</span>
+          <button class="btn btn-primary" id="sendBtn">寄给月亮 <span>✦</span></button>
+        </div>
+      </div>
+      <div class="card reply-card">
+        <div class="reply-head"><span class="reply-icon">☾</span><div><div class="reply-title">月亮的回信</div><div class="reply-sub">Moon's Reply</div></div></div>
+        <div class="reply-body" id="replyBody">
+          <div class="reply-empty"><div class="empty-moon">☾</div><p>你的信还在路上……</p><span>写完左侧的心事，月亮就会回信</span></div>
+        </div>
+        <div class="reply-foot" id="replyFoot" hidden>
+          <button class="btn btn-small btn-ghost" id="saveBtn">♡ 收藏这封信</button>
+          <button class="btn btn-small btn-ghost" id="againBtn">↻ 再写一封</button>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="section letters-section">
+    <div class="section-head">
+      <p class="eyebrow">GALLERY · 星光信廊</p>
+      <h2>每一封心事，都会变成一颗星</h2>
+      <p class="section-sub">这里收藏着被留下的信与月亮的回信。</p>
+    </div>
+    <div class="gallery-toolbar"><span id="galleryCount">共 0 封信</span><button class="btn btn-small btn-ghost" id="clearAllBtn" hidden>清空信廊</button></div>
+    <div class="gallery" id="gallery"></div>
+  </section>
+</div>
+
+<!-- ============ 作品2：文字体温计 ============ -->
+<div class="app-view" id="view-thermo">
+  <div class="work-banner" style="--c1:#7ce0d0;--c2:#3aa8c8">
+    <button class="back-btn" data-nav="home">← 返回作品集</button>
+    <div class="wb-icon">🌡️</div>
+    <h1>文字体温计</h1>
+    <p>给一段话量个体温，看看它藏着怎样的情绪。</p>
+  </div>
+  <section class="section">
+    <div class="section-head">
+      <p class="eyebrow">TEXT ANALYSIS · 情绪检测</p>
+      <h2>你的文字，今天几度？</h2>
+      <p class="section-sub">粘贴一段聊天、文案或心情感悟，AI 帮你分析情绪倾向与表达温度。</p>
+    </div>
+    <div class="write-grid">
+      <div class="card">
+        <div class="card-label">输入要检测的文字</div>
+        <div class="textarea-wrap">
+          <textarea id="thermoInput" maxlength="600" placeholder="例如：今天被表扬了，超级开心！不过晚上又要加班，有点崩溃……"></textarea>
+          <span class="char-count"><span id="thermoCount">0</span>/600</span>
+        </div>
+        <div class="compose-foot"><span class="privacy-note">🔒 文本仅在本地分析</span><button class="btn btn-primary" id="thermoBtn">开始测量 🌡️</button></div>
+        <div class="chip-row">
+          <span class="chip" data-sample="今天真的好开心，收到了喜欢的人的消息，感觉整个人都在发光！😊">试试：开心</span>
+          <span class="chip" data-sample="烦死了，怎么什么都做不好，一点都不想继续了。">试试：负面</span>
+        </div>
+      </div>
+      <div class="card thermo-result" id="thermoResult">
+        <div class="thermo-empty"><div class="empty-moon" style="color:rgba(124,224,208,.35)">🌡️</div><p>等待你的文字……</p><span>测量结果会显示在这里</span></div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- ============ 作品3：时间邮差 ============ -->
+<div class="app-view" id="view-time">
+  <div class="work-banner" style="--c1:#a99bff;--c2:#7b6fe0">
+    <button class="back-btn" data-nav="home">← 返回作品集</button>
+    <div class="wb-icon">⏳</div>
+    <h1>时间邮差</h1>
+    <p>写一封信，寄给未来某个日子的自己。</p>
+  </div>
+  <section class="section">
+    <div class="section-head">
+      <p class="eyebrow">TIME CAPSULE · 时间胶囊</p>
+      <h2>嗨，未来的我，你还好吗？</h2>
+      <p class="section-sub">写下此刻的心情或期许，选一个开启的日子。到那天，时间会替你把它拆开。</p>
+    </div>
+    <div class="write-grid">
+      <div class="card">
+        <div class="card-label">给未来的自己起个标题</div>
+        <input class="text-input" id="capTitle" maxlength="30" placeholder="例如：希望那时的你已经……">
+        <div class="card-label label-gap">写下你想说的话</div>
+        <div class="textarea-wrap">
+          <textarea id="capBody" maxlength="800" placeholder="现在的我，正在经历……&#10;想对未来的你说……"></textarea>
+          <span class="char-count"><span id="capCount">0</span>/800</span>
+        </div>
+        <div class="card-label label-gap">选择开启时间</div>
+        <div class="mood-row" id="delayRow">
+          <button class="mood delay-opt" data-days="7">7 天后</button>
+          <button class="mood delay-opt" data-days="30">30 天后</button>
+          <button class="mood delay-opt" data-days="180">半年后</button>
+          <button class="mood delay-opt" data-days="365">一年后</button>
+        </div>
+        <div class="compose-foot"><span class="privacy-note">🔒 胶囊保存在你的浏览器</span><button class="btn btn-primary" id="sealBtn">封存胶囊 ⏳</button></div>
+      </div>
+      <div class="card capsule-card">
+        <div class="reply-head"><span class="reply-icon" style="color:var(--lav)">⏳</span><div><div class="reply-title">我的时间胶囊</div><div class="reply-sub">Time Capsules</div></div></div>
+        <div class="capsule-list" id="capsuleList"></div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- ============ 作品4：故事种子 ============ -->
+<div class="app-view" id="view-story">
+  <div class="work-banner" style="--c1:#ff9ec4;--c2:#f06a9c">
+    <button class="back-btn" data-nav="home">← 返回作品集</button>
+    <div class="wb-icon">📖</div>
+    <h1>故事种子</h1>
+    <p>给一个词，长出一个故事。</p>
+  </div>
+  <section class="section">
+    <div class="section-head">
+      <p class="eyebrow">STORY GENERATOR · 创意写作</p>
+      <h2>一颗种子，一个世界</h2>
+      <p class="section-sub">输入一个词，选一种风格，AI 帮你把它写成一篇带插画的小故事。</p>
+    </div>
+    <div class="write-grid">
+      <div class="card">
+        <div class="card-label">你的故事种子（一个词或短句）</div>
+        <input class="text-input" id="seedInput" maxlength="20" placeholder="例如：会飞的猫、雨伞、星星 ……">
+        <div class="card-label label-gap">选择故事风格</div>
+        <div class="mood-row" id="styleRow">
+          <button class="mood style-opt active" data-style="童话">🏰 童话</button>
+          <button class="mood style-opt" data-style="科幻">🚀 科幻</button>
+          <button class="mood style-opt" data-style="治愈">🌿 治愈</button>
+          <button class="mood style-opt" data-style="悬疑">🔮 悬疑</button>
+        </div>
+        <div class="compose-foot"><span class="privacy-note">✨ 每次生成都有新惊喜</span><button class="btn btn-primary" id="storyBtn">生成故事 📖</button></div>
+      </div>
+      <div class="card story-result" id="storyResult">
+        <div class="thermo-empty"><div class="empty-moon" style="color:rgba(255,158,196,.35)">📖</div><p>故事还没发芽……</p><span>种下一颗种子，看看它长成什么样</span></div>
+      </div>
+    </div>
+  </section>
+</div>
+</main>
+
+<footer class="footer"><span>✦ 星野研究所</span><span>四个 AI 小作品 · 用想象力点亮生活 · Made with AI &amp; care</span></footer>
+
+<!-- 信件弹窗 -->
+<div class="modal" id="letterModal" hidden>
+  <div class="modal-backdrop" data-close></div>
+  <div class="modal-card"><button class="modal-close" data-close aria-label="关闭">×</button><div id="modalContent"></div></div>
+</div>
+<div class="toast" id="toast"></div>
+<script src="app.js"></script>
+</body>
+</html>
