@@ -2,6 +2,7 @@
 
 > 四个人工智能创意小作品：月亮邮局、文字体温计、时间邮差、故事种子。
 > 一个链接，全部体验。
+> 源码仓库：https://github.com/sanxian333/starfield-lab
 
 这是《人工智能基础与应用》课程的结课作品。整个项目是一个**纯前端静态网站**：不需要服务器、不需要数据库、不需要申请任何 API Key，把文件放到 GitHub 仓库里开启 Pages，就能得到一个任何人都能打开的公开链接。
 
@@ -44,7 +45,7 @@ starfield-lab/
 
 ## 五、部署到 GitHub Pages（新手手把手）
 
-> 目标是拿到形如 `https://你的用户名.github.io/仓库名/` 的公开链接，任何人都能打开。
+> 目标是拿到形如 `https://sanxian333.github.io/仓库名/` 的公开链接，任何人都能打开。
 
 ### 第 1 步：注册 / 登录 GitHub
 打开 <https://github.com>，注册账号（或登录已有账号）。
@@ -78,7 +79,7 @@ starfield-lab/
 等 1–2 分钟刷新页面，顶部会出现绿色提示 **Your site is live at ...**，形如：
 
 ```
-https://你的用户名.github.io/starfield-lab/
+https://sanxian333.github.io/starfield-lab/
 ```
 
 这就是成果链接，填进实验报告并提交给老师即可。
