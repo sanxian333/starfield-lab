@@ -6,6 +6,12 @@ const LS_KEY = 'moonpost_letters_v1';
 const $ = (s) => document.querySelector(s);
 const $$ = (s) => Array.from(document.querySelectorAll(s));
 
+/* ===== GitHub 仓库一键跳转 =====
+   只需改下面这一个地址，页面里所有「GitHub 仓库 / 查看 GitHub 源码」按钮都会同步更新。
+   若某个作品有独立仓库，给对应 <a> 加 data-repo="独立仓库地址" 即可覆盖默认值。 */
+const REPO_URL = 'https://github.com/sanxian333/starfield-lab';
+$$('[data-repo-link]').forEach(a => { a.href = a.dataset.repo || REPO_URL; });
+
 /* ---------- 回信语料库：按情绪分类 ---------- */
 const REPLY_DATA = {
   '焦虑': {
@@ -369,4 +375,3 @@ $('#storyBtn').addEventListener('click', () => {
 renderGallery();
 updateStats();
 renderCaps();
-
